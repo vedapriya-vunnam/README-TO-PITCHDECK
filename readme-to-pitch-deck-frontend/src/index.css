@@ -1,0 +1,81 @@
+:root {
+  --bg: #0F172B;
+  --bg-raised: #16213D;
+  --bg-raised-2: #1C2A4A;
+  --paper: #F6F1E4;
+  --paper-dim: #EBE3CE;
+  --ink: #1B2130;
+  --ink-soft: #565F78;
+  --ink-faint: #8B92A8;
+  --amber: #D9A441;
+  --amber-deep: #B9822B;
+  --teal: #2FBF9F;
+  --teal-deep: #1E8F76;
+  --rose: #C1543C;
+  --line-dark: rgba(246, 241, 228, 0.14);
+  --line-paper: rgba(27, 33, 48, 0.16);
+
+  --display: "Fraunces", "Iowan Old Style", serif;
+  --mono: "IBM Plex Mono", "SFMono-Regular", monospace;
+  --body: "Inter", -apple-system, sans-serif;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background:
+    radial-gradient(circle at 12% -10%, rgba(217, 164, 65, 0.10), transparent 45%),
+    radial-gradient(circle at 90% 0%, rgba(47, 191, 159, 0.08), transparent 40%),
+    var(--bg);
+  color: var(--paper);
+  font-family: var(--body);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--amber);
+  color: var(--ink);
+}
+
+/* focus visibility */
+button:focus-visible,
+textarea:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+.mono {
+  font-family: var(--mono);
+}
